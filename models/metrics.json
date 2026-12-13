@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "selected": "Random forest (tuned)",
+  "comparison": {
+    "Predict the average": {
+      "cv_rmse": 11706.353514013344,
+      "cv_r2": -0.00252120315226545,
+      "train_r2": 0.0,
+      "params": null
+    },
+    "Linear regression": {
+      "cv_rmse": 4816.1420005352375,
+      "cv_r2": 0.828044603700738,
+      "train_r2": 0.8353942793703956,
+      "params": null
+    },
+    "Decision tree (tuned)": {
+      "cv_rmse": 4779.978583064475,
+      "cv_r2": 0.8291466494155619,
+      "train_r2": 0.8643120665588206,
+      "params": {
+        "max_depth": 5,
+        "min_samples_leaf": 1,
+        "min_samples_split": 10
+      }
+    },
+    "Random forest (tuned)": {
+      "cv_rmse": 4574.653535419231,
+      "cv_r2": 0.8441912966524445,
+      "train_r2": 0.8718823772949638,
+      "params": {
+        "max_depth": 5,
+        "min_samples_leaf": 2,
+        "min_samples_split": 2,
+        "n_estimators": 200
+      }
+    }
+  },
+  "test": {
+    "train": {
+      "r2": 0.8689760031838056,
+      "mae": 2318.990028804861,
+      "rmse": 4235.458334334236
+    },
+    "test": {
+      "r2": 0.9013721066666982,
+      "mae": 2407.402134661801,
+      "rmse": 4257.1673074466935
+    }
+  },
+  "rows": 1337,
+  "test_rows": 268,
+  "mae_by_smoker": {
+    "no": 2561.6161305368137,
+    "yes": 2193.1929735053973
+  },
+  "feature_stats": {
+    "age": {
+      "min": 18.0,
+      "max": 64.0,
+      "median": 39.0
+    },
+    "bmi": {
+      "min": 15.96,
+      "max": 53.13,
+      "median": 30.4
+    },
+    "children": {
+      "min": 0.0,
+      "max": 5.0,
+      "median": 1.0
+    }
+  }
+}
