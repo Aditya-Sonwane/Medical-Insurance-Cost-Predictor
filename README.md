@@ -23,7 +23,6 @@ The user enters their details in a single form (height and weight are converted 
 
 ## Features
 
-- Exploratory analysis and modelling in the original notebook.
 - Single-page form: enter the details, press **Estimate cost**, read the result. Nothing about the result is shown until the user submits.
 - Estimated yearly charges with the typical error for the person's group, plus the calculated BMI.
 - Warning when an input lies outside the range of the training data.
